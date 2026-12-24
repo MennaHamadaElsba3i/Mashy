@@ -1,0 +1,488 @@
+import type { Building } from '../types';
+
+export const buildingsData: Building[] = [
+  {
+    id: 'bld-13',
+    slug: 'al-olaya-1',
+    name: { ar: 'العليا 1', en: 'Al Olaya 1' },
+    neighborhood: 'al-olaya',
+    neighborhoodLabel: { ar: 'حي العليا', en: 'AL OLAYA' },
+    location: {
+      ar: 'شارع العليا، حي العليا، وسط الرياض',
+      en: 'Olaya Street, Al Olaya, Central Riyadh',
+    },
+    shortDescription: {
+      ar: 'شقق سكنية في قلب حي العليا على شارع العليا بموقع استراتيجي على بُعد دقيقة من مترو وزارة الداخلية.',
+      en: 'Residential apartments in the heart of Al Olaya on Olaya Street, one minute on foot from the Ministry of Interior Metro station.',
+    },
+    fullDescription: {
+      ar: 'شقق سكنية في قلب حي العليا – موقع استراتيجي وسط مدينة الرياض. تقع العمارة على شارع العليا في أحد أكثر أحياء الرياض حيوية وتميزًا، وتوفر موقعًا مثاليًا يجمع بين سهولة الوصول إلى الجهات الحكومية، والمستشفيات، ووسائل النقل، وأبرز الوجهات الترفيهية والتجارية، مما يجعلها خيارًا مثاليًا للأفراد والعائلات والعاملين في القطاعات الحكومية والطبية والشركات.',
+      en: 'Residential apartments in the heart of Al Olaya District — a strategic location in central Riyadh on Olaya Street. Ideally positioned for immediate access to government ministries, major medical cities, Riyadh Metro, and dining destinations along Tahlia Street.',
+    },
+    image: '/images/property-1.jpg',
+    gallery: [
+      '/images/property-1.jpg',
+      '/images/interior-wide.jpg',
+      '/images/property-2.jpg',
+      '/images/detail-stair.jpg',
+    ],
+    totalUnits: 90,
+    unitMix: {
+      ar: 'استديو · غرفة وصالة · غرفة وصالة مع بلكونة',
+      en: 'Studio · 1BR & Living · 1BR with Balcony',
+    },
+    landmarks: [
+      { ar: 'دقيقة واحدة مشيًا على الأقدام عن محطة مترو وزارة الداخلية', en: '1 minute walk to Ministry of Interior Metro Station' },
+      { ar: '3 دقائق مشيًا على الأقدام عن وزارة الداخلية', en: '3 minutes walk to Ministry of Interior' },
+      { ar: '3 كم عن مدينة الملك فهد الطبية', en: '3 km from King Fahad Medical City' },
+      { ar: '4 كم عن المستشفى العسكري وشارع التحلية', en: '4 km from Military Hospital & Tahlia Street' },
+      { ar: '5 كم عن مستشفى قوى الأمن و6 كم عن التخصصي', en: '5 km from Security Forces Hospital & 6 km from KFSHRC' },
+      { ar: '20 دقيقة بالسيارة عن بوليفارد رياض سيتي و35 دقيقة عن المطار', en: '20 min to Boulevard Riyadh City & 35 min to KKIA Airport' },
+    ],
+    services: [
+      { ar: 'عقود موثقة عبر منصة إيجار', en: 'Verified leasing via Ejar platform' },
+      { ar: 'شاملة الكهرباء والماء والإنترنت والصيانة', en: 'Utilities, fibre internet & maintenance included' },
+      { ar: 'فريق إشراف وحراسة في الموقع', en: 'On-site supervisor & caretaker support' },
+      { ar: 'دفع مرن (شهري / ربع / نصف سنوي / سنوي)', en: 'Flexible monthly, quarterly, or annual terms' },
+    ],
+    specifications: [
+      { label: { ar: 'الحي', en: 'District' }, value: { ar: 'العليا — وسط الرياض', en: 'Al Olaya — Central Riyadh' } },
+      { label: { ar: 'الوحدات', en: 'Capacity' }, value: { ar: '90 وحدة مفروشة', en: '90 Furnished Units' } },
+      { label: { ar: 'التصنيفات', en: 'Classifications' }, value: { ar: 'استديو / غرفة وصالة', en: 'Studio / 1BR & Lounge' } },
+      { label: { ar: 'النطاق السعري', en: 'Monthly Range' }, value: { ar: '3,000 – 6,000 ر.س', en: 'SAR 3,000 – 6,000' } },
+    ],
+  },
+  {
+    id: 'bld-12',
+    slug: 'al-aqiq-1',
+    name: { ar: 'العقيق 1', en: 'Al Aqiq 1' },
+    neighborhood: 'al-aqiq',
+    neighborhoodLabel: { ar: 'حي العقيق', en: 'AL AQIQ' },
+    location: {
+      ar: 'شارع التحلية، حي العقيق، شمال الرياض',
+      en: 'Tahlia St corridor, Al Aqiq, North Riyadh',
+    },
+    shortDescription: {
+      ar: '20 شقة سكنية بتصميم عصري في حي العقيق على بُعد 100 متر من حديقة العقيق و5 دقائق من المركز المالي.',
+      en: '20 contemporary furnished apartments in Al Aqiq, 100 metres from Al Aqiq Park and five minutes from KAFD.',
+    },
+    fullDescription: {
+      ar: 'شقق سكنية مميزة تضم 20 شقة سكنية متنوعة بتصميم عصري وموقع استراتيجي في حي العقيق على شارع التحلية، بالقرب من أبرز الوجهات والخدمات في شمال الرياض، وتجمع بين الهدوء وسهولة الوصول للمطاعم والمقاهي والخدمات اليومية.',
+      en: 'A 20-unit contemporary residential building in Al Aqiq offering calm, practical furnished living minutes from King Abdullah Financial District (KAFD), Boulevard Riyadh, and Al Aqiq Park.',
+    },
+    image: '/images/interior-wide.jpg',
+    gallery: [
+      '/images/interior-wide.jpg',
+      '/images/property-2.jpg',
+      '/images/detail-stair.jpg',
+      '/images/about-interior.jpg',
+    ],
+    totalUnits: 20,
+    unitMix: {
+      ar: 'استديو · غرفة وصالة · غرفتين وصالة',
+      en: 'Studios · 1BR & Living · 2BR & Living',
+    },
+    landmarks: [
+      { ar: '100 متر فقط عن حديقة العقيق', en: '100 metres from Al Aqiq Park' },
+      { ar: '5 دقائق عن البوليفارد والمركز المالي (KAFD)', en: '5 minutes from Boulevard & KAFD' },
+      { ar: '20 دقيقة عن جامعة الأميرة نورة', en: '20 minutes from Princess Nourah University' },
+      { ar: '25 دقيقة عن مطار الملك خالد الدولي', en: '25 minutes from King Khalid International Airport' },
+    ],
+    services: [
+      { ar: 'تأثيث عصري متكامل وجاهز للسكن', en: 'Contemporary turnkey furnishings' },
+      { ar: 'صيانة وقائية مستمرة للكهرباء والسباكة والتكييف', en: 'Ongoing preventive MEP & AC maintenance' },
+      { ar: 'توثيق رسمي عبر منصة إيجار', en: 'Official Ejar lease documentation' },
+      { ar: 'قرب مباشر من المقاهي والمطاعم والخدمات', en: 'Walkable access to cafés and daily amenities' },
+    ],
+    specifications: [
+      { label: { ar: 'الحي', en: 'District' }, value: { ar: 'العقيق — شمال الرياض', en: 'Al Aqiq — North Riyadh' } },
+      { label: { ar: 'الوحدات', en: 'Capacity' }, value: { ar: '20 وحدة مفروشة', en: '20 Furnished Units' } },
+      { label: { ar: 'التصنيفات', en: 'Classifications' }, value: { ar: 'متنوعة التصاميم', en: 'Mixed Layouts' } },
+      { label: { ar: 'التشغيل', en: 'Management' }, value: { ar: 'إدارة ماشي', en: 'Managed by MASHY' } },
+    ],
+  },
+  {
+    id: 'bld-1',
+    slug: 'al-munisiyah-1',
+    name: { ar: 'المونسيه 1', en: 'Al Munisiyah 1' },
+    neighborhood: 'al-munisiyah',
+    neighborhoodLabel: { ar: 'حي المونسية', en: 'AL MUNISIYAH' },
+    location: {
+      ar: 'شارع 381، حي المونسية، شرق الرياض',
+      en: 'Street 381, Al Munisiyah, East Riyadh',
+    },
+    shortDescription: {
+      ar: 'شقق مفروشة عملية في حي المونسية على شارع 381 على خطوات من التموينات والمدارس والخدمات.',
+      en: 'Practical furnished apartments on Street 381 in Al Munisiyah, steps from groceries, schools, and everyday services.',
+    },
+    fullDescription: {
+      ar: 'المونسيه 1 شقق سكنية مميزة في حي المونسية على شارع 381، تتميز بموقع حيوي قريب من جميع الخدمات الأساسية واليومية، وتضم استديوهات وشقق غرفة وصالة وغرفتين وصالة بتصاميم عملية ومساحات مناسبة للسكن العائلي والفردي.',
+      en: 'Al Munisiyah 1 offers studio, one-bedroom, and two-bedroom furnished apartments on Street 381, balancing quiet residential surroundings with immediate access to daily essentials.',
+    },
+    image: '/images/building-2.jpg',
+    gallery: [
+      '/images/building-2.jpg',
+      '/images/journal-2.jpg',
+      '/images/property-2.jpg',
+      '/images/interior-wide.jpg',
+    ],
+    totalUnits: 9,
+    unitMix: {
+      ar: 'استديوهات · غرفة وصالة · غرفتين وصالة',
+      en: 'Studios · 1BR & Living · 2BR & Living',
+    },
+    landmarks: [
+      { ar: 'على بُعد خطوات من التموينات والمغاسل والمدارس', en: 'Steps from groceries, laundries & schools' },
+      { ar: 'وصول سريع إلى طريق الثمامة والدائري الشرقي', en: 'Direct access to Al Thumamah & Eastern Ring Rd' },
+      { ar: 'بيئة هادئة مناسبة للعائلات والأفراد', en: 'Quiet residential block ideal for families & professionals' },
+    ],
+    services: [
+      { ar: 'أثاث عملي ومطابخ مجهزة بالكامل', en: 'Practical furniture & fully equipped kitchens' },
+      { ar: 'عقود إيجار شهرية وسنوية مرنة', en: 'Flexible monthly and annual lease terms' },
+      { ar: 'صيانة دورية واستجابة سريعة', en: 'Routine maintenance and responsive support' },
+    ],
+    specifications: [
+      { label: { ar: 'الحي', en: 'District' }, value: { ar: 'المونسية — شارع 381', en: 'Al Munisiyah — Street 381' } },
+      { label: { ar: 'الوحدات', en: 'Capacity' }, value: { ar: '9 وحدات سكنية', en: '9 Residential Units' } },
+      { label: { ar: 'التصنيفات', en: 'Classifications' }, value: { ar: 'استديو / غرفة / غرفتين', en: 'Studio / 1BR / 2BR' } },
+      { label: { ar: 'التوثيق', en: 'Contracts' }, value: { ar: 'موثق عبر إيجار', en: 'Ejar Registered' } },
+    ],
+  },
+  {
+    id: 'bld-2',
+    slug: 'al-arid-1',
+    name: { ar: 'العارض 1', en: 'Al Arid 1' },
+    neighborhood: 'al-arid',
+    neighborhoodLabel: { ar: 'حي العارض', en: 'AL ARID' },
+    location: {
+      ar: 'شارع عبدالله بن العاص، حي العارض، شمال الرياض',
+      en: 'Abdullah Bin Al-As St, Al Arid, North Riyadh',
+    },
+    shortDescription: {
+      ar: 'عمارة سكنية هادئة تضم 8 شقق في حي العارض على بُعد 5 كم من محطة مترو ساب بالخط الأزرق.',
+      en: 'An 8-apartment residence in Al Arid on Abdullah Bin Al-As Street, 5 km from SAB Blue Line Metro station.',
+    },
+    fullDescription: {
+      ar: 'العارض 1 شقق سكنية مميزة تتكون من 8 شقق في حي العارض على شارع عبدالله بن العاص، بموقع حيوي قريب من الخدمات اليومية والمدارس والمطاعم، وتبعد حوالي 5 كم عن محطة ساب على الخط الأزرق لمترو الرياض و15 دقيقة عن مطار الملك خالد.',
+      en: 'Al Arid 1 houses 8 spacious furnished apartments on Abdullah Bin Al-As Street—featuring 100 m² studios and two-bedroom residences with utilities included, Ejar registration, and rapid links to KKIA Airport and SAB Metro station.',
+    },
+    image: '/images/hero-residence.jpg',
+    gallery: [
+      '/images/hero-residence.jpg',
+      '/images/journal-1.jpg',
+      '/images/interior-wide.jpg',
+      '/images/journal-2.jpg',
+    ],
+    totalUnits: 8,
+    unitMix: {
+      ar: 'استديوهات (100 م²) · غرفتين وصالة (100 م²)',
+      en: 'Studios (100 m²) · 2BR & Living (100 m²)',
+    },
+    landmarks: [
+      { ar: '5 كم عن محطة ساب — الخط الأزرق لمترو الرياض', en: '5 km from SAB Station — Riyadh Metro Blue Line' },
+      { ar: '15 دقيقة إلى مطار الملك خالد الدولي', en: '15 minutes to King Khalid International Airport' },
+      { ar: '17 دقيقة إلى جامعة الأميرة نورة و20 دقيقة إلى البوليفارد', en: '17 min to Princess Nourah Univ. & 20 min to Boulevard' },
+    ],
+    services: [
+      { ar: 'تشمل الكهرباء والماء والإنترنت', en: 'Electricity, water & internet included' },
+      { ar: 'مطبخ مجهز بأدوات الطبخ وغسالة ملابس', en: 'Equipped kitchenware & washing machine' },
+      { ar: 'صيانة الكهرباء والسباكة مشمولة', en: 'Electrical & plumbing maintenance included' },
+    ],
+    specifications: [
+      { label: { ar: 'الحي', en: 'District' }, value: { ar: 'العارض — شارع عبدالله بن العاص', en: 'Al Arid — Abdullah Bin Al-As St' } },
+      { label: { ar: 'الوحدات', en: 'Capacity' }, value: { ar: '8 شقق عائلية واستديو', en: '8 Units' } },
+      { label: { ar: 'المساحة', en: 'Typical Area' }, value: { ar: '100 م²', en: '100 m²' } },
+      { label: { ar: 'الأسعار', en: 'Rates' }, value: { ar: '3,000 – 5,000 ر.س / شهرياً', en: 'SAR 3,000 – 5,000 / mo' } },
+    ],
+  },
+  {
+    id: 'bld-3',
+    slug: 'al-arid-2',
+    name: { ar: 'العارض 2', en: 'Al Arid 2' },
+    neighborhood: 'al-arid',
+    neighborhoodLabel: { ar: 'حي العارض', en: 'AL ARID' },
+    location: {
+      ar: 'شارع محمد الصيرفي، حي العارض، شمال الرياض',
+      en: 'Mohammed Al-Sairafi St, Al Arid, North Riyadh',
+    },
+    shortDescription: {
+      ar: 'شقق مفروشة على شارع محمد الصيرفي في حي العارض تجمع بين الهدوء وقرب الطرق الرئيسية ومحطة مترو ساب.',
+      en: 'Furnished apartments on Mohammed Al-Sairafi Street in Al Arid, close to main arterials and SAB Metro station.',
+    },
+    fullDescription: {
+      ar: 'العارض 2 شقق سكنية في حي العارض على شارع محمد الصيرفي، تتميز بموقع حيوي قريب من التموينات والمغاسل والمدارس والمطاعم، وتبعد حوالي 5 كم عن محطة ساب على الخط الأزرق لمترو الرياض.',
+      en: 'Al Arid 2 on Mohammed Al-Sairafi Street offers calm residential apartments surrounded by daily services and within 5 km of the Riyadh Metro Blue Line.',
+    },
+    image: '/images/journal-1.jpg',
+    gallery: [
+      '/images/journal-1.jpg',
+      '/images/property-2.jpg',
+      '/images/interior-wide.jpg',
+      '/images/detail-stair.jpg',
+    ],
+    totalUnits: 5,
+    unitMix: { ar: 'استديوهات · غرفة وصالة', en: 'Studios · 1BR & Living' },
+    landmarks: [
+      { ar: '5 كم عن محطة ساب — الخط الأزرق لمترو الرياض', en: '5 km from SAB Metro Station (Blue Line)' },
+      { ar: 'قريب من التموينات والمدارس والمقاهي', en: 'Close to groceries, schools & cafés' },
+    ],
+    services: [
+      { ar: 'تجهيز مفروش كامل وعقود موثقة', en: 'Full turnkey setup & Ejar leases' },
+      { ar: 'صيانة وإشراف من فريق ماشي', en: 'MASHY maintenance & supervision' },
+    ],
+    specifications: [
+      { label: { ar: 'الحي', en: 'District' }, value: { ar: 'العارض — شارع محمد الصيرفي', en: 'Al Arid — Mohammed Al-Sairafi St' } },
+      { label: { ar: 'الوحدات', en: 'Capacity' }, value: { ar: '5 وحدات', en: '5 Units' } },
+      { label: { ar: 'الأسعار', en: 'Rates' }, value: { ar: 'ابتداءً من 3,300 ر.س / شهرياً', en: 'From SAR 3,300 / mo' } },
+    ],
+  },
+  {
+    id: 'bld-4',
+    slug: 'al-arid-3',
+    name: { ar: 'العارض 3', en: 'Al Arid 3' },
+    neighborhood: 'al-arid',
+    neighborhoodLabel: { ar: 'حي العارض', en: 'AL ARID' },
+    location: {
+      ar: 'شارع محمد بن أبان، حي العارض، شمال الرياض',
+      en: 'Mohammed Bin Aban St, Al Arid, North Riyadh',
+    },
+    shortDescription: {
+      ar: 'وحدات سكنية عملية في حي العارض على شارع محمد بن أبان قريبة من الطرق الرئيسية والخدمات اليومية.',
+      en: 'Practical furnished units on Mohammed Bin Aban Street in Al Arid near major roads and daily amenities.',
+    },
+    fullDescription: {
+      ar: 'العارض 3 شقق سكنية مميزة في حي العارض على شارع محمد بن أبان، بموقع حيوي قريب من جميع الخدمات الأساسية واليومية ويبعد 5 كم عن محطة مترو ساب على الخط الأزرق.',
+      en: 'Al Arid 3 sits on Mohammed Bin Aban Street in North Riyadh’s growing Al Arid district, offering quiet living minutes from daily services and SAB Metro.',
+    },
+    image: '/images/building-1.jpg',
+    gallery: [
+      '/images/building-1.jpg',
+      '/images/interior-wide.jpg',
+      '/images/journal-2.jpg',
+      '/images/about-interior.jpg',
+    ],
+    totalUnits: 4,
+    unitMix: { ar: 'استديوهات · غرفة وصالة', en: 'Studios · 1BR & Living' },
+    landmarks: [
+      { ar: '5 كم عن محطة ساب بالخط الأزرق لمترو الرياض', en: '5 km from SAB Metro Station (Blue Line)' },
+      { ar: 'قريب من الطرق الرئيسية في شمال الرياض', en: 'Direct access to North Riyadh arterials' },
+    ],
+    services: [
+      { ar: 'إدارة وصيانة شاملة من ماشي', en: 'Full management & maintenance by MASHY' },
+      { ar: 'عقود شهرية وسنوية مرنة', en: 'Flexible monthly & annual terms' },
+    ],
+    specifications: [
+      { label: { ar: 'الحي', en: 'District' }, value: { ar: 'العارض — شارع محمد بن أبان', en: 'Al Arid — Mohammed Bin Aban St' } },
+      { label: { ar: 'الوحدات', en: 'Capacity' }, value: { ar: '4 وحدات', en: '4 Units' } },
+      { label: { ar: 'التوثيق', en: 'Contracts' }, value: { ar: 'منصة إيجار', en: 'Ejar Registered' } },
+    ],
+  },
+  {
+    id: 'bld-5',
+    slug: 'al-narjis-1',
+    name: { ar: 'النرجس 1', en: 'Al Narjis 1' },
+    neighborhood: 'al-narjis',
+    neighborhoodLabel: { ar: 'حي النرجس', en: 'AL NARJIS' },
+    location: {
+      ar: 'شارع مالك بن أنس، حي النرجس، شمال الرياض',
+      en: 'Malik Bin Anas St, Al Narjis, North Riyadh',
+    },
+    shortDescription: {
+      ar: 'شقق مفروشة على شارع مالك بن أنس على بُعد 100 متر فقط من حديقة الملتقى و5 كم من محطة مترو ساب.',
+      en: 'Furnished apartments on Malik Bin Anas Street, just 100 metres from Al Multaqa Park and 5 km from SAB Metro.',
+    },
+    fullDescription: {
+      ar: 'النرجس 1 شقق سكنية مميزة في حي النرجس على شارع مالك بن أنس، تبعد حوالي 100 متر فقط عن حديقة الملتقى وحوالي 5 كم عن الخط الأزرق لمترو الرياض – محطة ساب، لتوفر أجواء مناسبة للمشي والاسترخاء مع قربها من جميع الخدمات اليومية.',
+      en: 'Al Narjis 1 enjoys a peaceful setting 100 metres from Al Multaqa Park on Malik Bin Anas Street, offering studios with private roof terraces and furnished flats near SAB Metro.',
+    },
+    image: '/images/property-3.jpg',
+    gallery: [
+      '/images/property-3.jpg',
+      '/images/property-2.jpg',
+      '/images/journal-2.jpg',
+      '/images/interior-wide.jpg',
+    ],
+    totalUnits: 7,
+    unitMix: { ar: 'استديو مع سطح · غرفة وصالة', en: 'Roof Studio · 1BR & Living' },
+    landmarks: [
+      { ar: '100 متر عن حديقة الملتقى', en: '100 metres from Al Multaqa Park' },
+      { ar: '5 كم عن محطة مترو ساب بالخط الأزرق', en: '5 km from SAB Metro Station' },
+    ],
+    services: [
+      { ar: 'تجهيز مفروش كامل مع أجهزة المطبخ والغسالة', en: 'Full turnkey furnishings & appliances' },
+      { ar: 'خدمة عملاء وصيانة سريعة', en: 'Dedicated resident support & maintenance' },
+    ],
+    specifications: [
+      { label: { ar: 'الحي', en: 'District' }, value: { ar: 'النرجس — شارع مالك بن أنس', en: 'Al Narjis — Malik Bin Anas St' } },
+      { label: { ar: 'الوحدات', en: 'Capacity' }, value: { ar: '7 وحدات', en: '7 Units' } },
+      { label: { ar: 'الأسعار', en: 'Rates' }, value: { ar: 'ابتداءً من 3,500 ر.س / شهرياً', en: 'From SAR 3,500 / mo' } },
+    ],
+  },
+  {
+    id: 'bld-6',
+    slug: 'al-narjis-2',
+    name: { ar: 'النرجس 2', en: 'Al Narjis 2' },
+    neighborhood: 'al-narjis',
+    neighborhoodLabel: { ar: 'حي النرجس', en: 'AL NARJIS' },
+    location: {
+      ar: 'شارع 95 (داخل مجمع سكني)، حي النرجس، شمال الرياض',
+      en: 'Street 95 (Residential Compound), Al Narjis, North Riyadh',
+    },
+    shortDescription: {
+      ar: 'شقق داخل مجمع سكني هادئ على شارع 95 قرب طريق أبو بكر الصديق بخصوصية عالية.',
+      en: 'Apartments inside a quiet gated compound on Street 95 near Abu Bakr Al-Siddiq Road.',
+    },
+    fullDescription: {
+      ar: 'النرجس 2 شقق سكنية مميزة في حي النرجس على شارع 95، تقع داخل مجمع سكني يوفر هدوءًا وخصوصية وأجواء سكنية مريحة مع قربها من طريق أبو بكر الصديق وعلى بُعد 5 كم من محطة مترو ساب.',
+      en: 'Located inside a calm residential compound on Street 95, Al Narjis 2 pairs privacy with direct connectivity to Abu Bakr Al-Siddiq Road and SAB Metro.',
+    },
+    image: '/images/building-1.jpg',
+    gallery: [
+      '/images/building-1.jpg',
+      '/images/about-interior.jpg',
+      '/images/interior-wide.jpg',
+      '/images/property-2.jpg',
+    ],
+    totalUnits: 6,
+    unitMix: { ar: 'غرفة وصالة · غرفتين وصالة', en: '1BR & Living · 2BR & Living' },
+    landmarks: [
+      { ar: 'داخل مجمع سكني هادئ وخاص', en: 'Inside a quiet private residential compound' },
+      { ar: 'قريب من طريق أبو بكر الصديق ومحطة مترو ساب (5 كم)', en: 'Near Abu Bakr Al-Siddiq Rd & SAB Metro (5 km)' },
+    ],
+    services: [
+      { ar: 'بيئة مجمع سكني آمنة وهادئة', en: 'Secure compound living environment' },
+      { ar: 'إدارة وتشغيل متكامل من ماشي', en: 'Full management by MASHY' },
+    ],
+    specifications: [
+      { label: { ar: 'الحي', en: 'District' }, value: { ar: 'النرجس — شارع 95', en: 'Al Narjis — Street 95' } },
+      { label: { ar: 'الوحدات', en: 'Capacity' }, value: { ar: '6 وحدات', en: '6 Units' } },
+      { label: { ar: 'الطابع', en: 'Setting' }, value: { ar: 'مجمع سكني خاص', en: 'Compound Residence' } },
+    ],
+  },
+  {
+    id: 'bld-7',
+    slug: 'al-narjis-3',
+    name: { ar: 'النرجس 3', en: 'Al Narjis 3' },
+    neighborhood: 'al-narjis',
+    neighborhoodLabel: { ar: 'حي النرجس', en: 'AL NARJIS' },
+    location: {
+      ar: 'شارع 211، جنوب حي النرجس، شمال الرياض',
+      en: 'Street 211, South Al Narjis, North Riyadh',
+    },
+    shortDescription: {
+      ar: 'شقق في جنوب حي النرجس على بُعد 10 دقائق من جامعة الأميرة نورة وقريبة من طريق أنس بن مالك.',
+      en: 'Residences in South Al Narjis 10 minutes from Princess Nourah University and Anas Ibn Malik Road.',
+    },
+    fullDescription: {
+      ar: 'النرجس 3 شقق سكنية في جنوب حي النرجس على شارع 211، قريبة من طريق أنس بن مالك وعلى بُعد 10 دقائق بالسيارة من جامعة الأميرة نورة بنت عبدالرحمن و5 كم عن محطة مترو ساب، مما يجعلها مثالية للموظفين والطلاب والعائلات.',
+      en: 'Positioned in South Al Narjis on Street 211, Al Narjis 3 sits near Anas Ibn Malik Road and just 10 minutes from Princess Nourah University.',
+    },
+    image: '/images/building-2.jpg',
+    gallery: [
+      '/images/building-2.jpg',
+      '/images/property-2.jpg',
+      '/images/interior-wide.jpg',
+      '/images/detail-stair.jpg',
+    ],
+    totalUnits: 7,
+    unitMix: { ar: 'استديو · غرفة وصالة', en: 'Studio · 1BR & Living' },
+    landmarks: [
+      { ar: '10 دقائق بالسيارة إلى جامعة الأميرة نورة بنت عبدالرحمن', en: '10 min drive to Princess Nourah University' },
+      { ar: 'قريب من طريق أنس بن مالك ومحطة مترو ساب (5 كم)', en: 'Near Anas Ibn Malik Rd & SAB Metro (5 km)' },
+    ],
+    services: [
+      { ar: 'وحدات مفروشة جاهزة للسكن', en: 'Turnkey furnished apartments' },
+      { ar: 'توثيق عقود إيجار وصيانة مستمرة', en: 'Ejar registration & routine maintenance' },
+    ],
+    specifications: [
+      { label: { ar: 'الحي', en: 'District' }, value: { ar: 'جنوب النرجس — شارع 211', en: 'South Al Narjis — St 211' } },
+      { label: { ar: 'الوحدات', en: 'Capacity' }, value: { ar: '7 وحدات', en: '7 Units' } },
+      { label: { ar: 'القرب', en: 'Proximity' }, value: { ar: 'جامعة الأميرة نورة', en: 'PNU (10 min)' } },
+    ],
+  },
+  {
+    id: 'bld-8',
+    slug: 'al-malaz-1',
+    name: { ar: 'الملز 1', en: 'Al Malaz 1' },
+    neighborhood: 'al-malaz',
+    neighborhoodLabel: { ar: 'حي جرير – الملز', en: 'AL MALAZ – JARIR' },
+    location: {
+      ar: 'شارع أبي الفضائل العبادي، حي جرير – الملز، الرياض',
+      en: 'Abi Al-Fadael Al-Abadi St, Jarir – Al Malaz, Riyadh',
+    },
+    shortDescription: {
+      ar: '20 وحدة سكنية في حي جرير – الملز قرب منتزه الملك عبدالله ومحطة مترو صلاح الدين الأيوبي.',
+      en: '20 furnished apartments in Jarir – Al Malaz near King Abdullah Park and Salah Al-Din Metro station.',
+    },
+    fullDescription: {
+      ar: 'الملز 1 شقق سكنية مميزة في حي جرير – الملز، على شارع أبي الفضائل العبادي، تضم استديوهات وشقق غرفة وصالة وغرفتين وصالة. تبعد 5 دقائق عن حديقة الحيوانات و7 دقائق عن منتزه الملك عبدالله و2.5 كم عن محطة مترو صلاح الدين الأيوبي A12.',
+      en: 'Al Malaz 1 offers 20 furnished studios, 1BR, and 2BR apartments in Jarir – Al Malaz, minutes from King Abdullah Park, Riyadh Zoo, major hospitals, and Salah Al-Din Metro station (A12).',
+    },
+    image: '/images/about-interior.jpg',
+    gallery: [
+      '/images/about-interior.jpg',
+      '/images/interior-wide.jpg',
+      '/images/journal-2.jpg',
+      '/images/property-2.jpg',
+    ],
+    totalUnits: 20,
+    unitMix: { ar: 'استديو · غرفة وصالة · غرفتين وصالة', en: 'Studio · 1BR · 2BR' },
+    landmarks: [
+      { ar: '5 دقائق عن حديقة الحيوانات و7 دقائق عن منتزه الملك عبدالله', en: '5 min from Riyadh Zoo & 7 min from King Abdullah Park' },
+      { ar: '3 دقائق مشيًا عن محطة باص عمر بن عبدالعزيز 303 و2.5 كم عن مترو صلاح الدين A12', en: '3 min walk to Bus 303 & 2.5 km to Salah Al-Din Metro A12' },
+      { ar: '3 كم عن قوى الأمن و5 كم عن العسكري و6 كم عن مدينة الملك فهد الطبية', en: '3 km to Security Forces, 5 km to Military Hospital & 6 km to KFMC' },
+    ],
+    services: [
+      { ar: 'صيانة وتنظيف دوري للمرافق', en: 'Ongoing maintenance & common area care' },
+      { ar: 'تجهيز كامل وتوثيق عبر إيجار', en: 'Complete furnishings & Ejar contracts' },
+    ],
+    specifications: [
+      { label: { ar: 'الحي', en: 'District' }, value: { ar: 'جرير – الملز', en: 'Jarir – Al Malaz' } },
+      { label: { ar: 'الوحدات', en: 'Capacity' }, value: { ar: '20 وحدة مفروشة', en: '20 Furnished Units' } },
+      { label: { ar: 'الأسعار', en: 'Rates' }, value: { ar: '3,800 – 4,500 ر.س / شهرياً', en: 'SAR 3,800 – 4,500 / mo' } },
+    ],
+  },
+  {
+    id: 'bld-9',
+    slug: 'al-uraija-1',
+    name: { ar: 'العريجاء 1', en: 'Al Uraija 1' },
+    neighborhood: 'al-uraija-west',
+    neighborhoodLabel: { ar: 'العريجاء الغربي', en: 'AL URAIJA WEST' },
+    location: {
+      ar: 'شارع ينبع، حي العريجاء الغربي، غرب الرياض',
+      en: 'Yanbu Street, Al Uraija West, West Riyadh',
+    },
+    shortDescription: {
+      ar: 'شقق مفروشة في العريجاء الغربي على بُعد 300 متر من الدائري الغربي و3 كم من مترو الدوح (الخط البرتقالي).',
+      en: 'Furnished apartments in Al Uraija West, 300 metres from the Western Ring Road and 3 km from Al-Dauh Orange Line Metro.',
+    },
+    fullDescription: {
+      ar: 'العريجاء 1 شقق سكنية مميزة في حي العريجاء الغربي على شارع ينبع، تضم استديوهات كبيرة (100 م²) وشقق غرفة وصالة وغرفتين وصالة، على بُعد 300 متر فقط من الدائري الغربي ودقيقتين من الجسر المعلق و3 كم من محطة مترو الدوح.',
+      en: 'Al Uraija 1 sits on Yanbu Street in Al Uraija West—offering spacious 100 m² studios, 1BR, and 2BR family apartments just 300 metres from the Western Ring Road and 3 km from Al-Dauh Metro.',
+    },
+    image: '/images/journal-3.jpg',
+    gallery: [
+      '/images/journal-3.jpg',
+      '/images/journal-2.jpg',
+      '/images/property-2.jpg',
+      '/images/interior-wide.jpg',
+    ],
+    totalUnits: 14,
+    unitMix: { ar: 'استديو كبير · غرفة وصالة · غرفتين وصالة', en: 'Large Studio · 1BR · 2BR' },
+    landmarks: [
+      { ar: '300 متر فقط عن الدائري الغربي ودقيقتان عن الجسر المعلق', en: '300 m from Western Ring Road & 2 min from Suspension Bridge' },
+      { ar: '3 كم عن محطة مترو الدوح — الخط البرتقالي', en: '3 km from Al-Dauh Metro Station (Orange Line)' },
+      { ar: '18 دقيقة عن حدائق الملك عبدالله العالمية و30 دقيقة عن القدية', en: '18 min to King Abdullah Int’l Gardens & 30 min to Qiddiya' },
+    ],
+    services: [
+      { ar: 'عقود مرنة (شهري / ربع / نصف سنوي / سنوي)', en: 'Flexible monthly, quarterly, semi-annual & annual leases' },
+      { ar: 'أثاث جديد ومطبخ مجهز وغسالة ملابس', en: 'New furnishings, equipped kitchen & washing machine' },
+      { ar: 'توثيق رسمي عبر منصة إيجار وصيانة مشمولة', en: 'Ejar verified contracts & maintenance included' },
+    ],
+    specifications: [
+      { label: { ar: 'الحي', en: 'District' }, value: { ar: 'العريجاء الغربي — شارع ينبع', en: 'Al Uraija West — Yanbu St' } },
+      { label: { ar: 'الوحدات', en: 'Capacity' }, value: { ar: '14 وحدة مفروشة', en: '14 Furnished Units' } },
+      { label: { ar: 'الأسعار', en: 'Rates' }, value: { ar: '3,000 – 4,000 ر.س / شهرياً', en: 'SAR 3,000 – 4,000 / mo' } },
+    ],
+  },
+];
